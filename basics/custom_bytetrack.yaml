@@ -1,0 +1,22 @@
+# Özel ByteTrack ayarları - Drone top takibi için optimize edilmiş
+# Varsayılan bytetrack.yaml'dan farklı olanlar işaretlenmiştir
+
+tracker_type: bytetrack
+
+# Yüksek güvenli tespit eşiği (ilk eşleştirme)
+track_high_thresh: 0.3       # Varsayılan: 0.5 → Düşürüldü: daha düşük güvenli tespitler de takibe alınır
+
+# Düşük güvenli tespit eşiği (ikinci eşleştirme)
+track_low_thresh: 0.05       # Varsayılan: 0.1 → Düşürüldü: bulanık/kısmi tespitler de değerlendirilir
+
+# Yeni track oluşturma eşiği (yüksek = daha az yeni ID)
+new_track_thresh: 0.5        # Varsayılan: 0.6 → Düşürüldü: Yeni track oluşturmak zorlaştırıldı
+
+# Kayıp track buffer (kaç frame boyunca kayıp track'i hafızada tut)
+track_buffer: 150            # Varsayılan: 30 → 5x artırıldı (~5 saniye @ 30fps)
+
+# IoU eşleştirme eşiği
+match_thresh: 0.7            # Varsayılan: 0.8 → Düşürüldü: daha esnek eşleştirme
+
+# Minimum kutu alanı (çok küçük tespitleri filtrele)
+# mot20: false                # MOT20 modu (kapalı)
